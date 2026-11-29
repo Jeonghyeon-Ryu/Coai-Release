@@ -225,38 +225,56 @@ footer .grow{margin-left:auto}
       <article class="card">
         <span class="tag">Windows 10/11 · x64</span>
         <h3>Coai 데스크톱</h3>
-        <p class="meta">v0.1.54 · 설치본(.exe) · 약 106MB</p>
-        <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/download/v0.1.54/Coai_0.1.54_x64-setup.exe">설치본 받기</a>
+        <p class="meta">v0.1.55 · 설치본(.exe) · 약 107MB</p>
+        <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/download/v0.1.55/Coai_0.1.55_x64-setup.exe">설치본 받기</a>
         <ol class="steps">
           <li><b>1</b><span><strong>실행.</strong> 내려받은 설치본을 두 번 누릅니다.</span></li>
           <li><b>2</b><span><strong>경고 넘기기.</strong> SmartScreen이 막으면 <strong>추가 정보</strong>, <strong>실행</strong>을 차례로 누릅니다. 아래 안내도 함께 읽어 주세요.</span></li>
           <li><b>3</b><span><strong>엔진 넣기.</strong> 설정 화면에서 쓰실 엔진 자격을 넣으면 직원이 일을 시작합니다.</span></li>
           <li><b>4</b><span><strong>터미널에서도.</strong> 새로 연 터미널의 프로젝트 폴더에서 <code>coai</code>를 치면 그 폴더의 일을 직원에게 맡깁니다. <a href="#cli">아래</a>를 보세요.</span></li>
         </ol>
-        <p class="hash">SHA-256<br>d5fa8c91a2953c89dc060b7240e5000452cf78d5560b74ae3239826f8b8ceee0</p>
+        <p class="hash">SHA-256<br>09e3cde2daa1fb973fde9f85c7d3787f15df6239608754519f06dad8b8cd211e</p>
+      </article>
+
+      <article class="card">
+        <span class="tag">Linux 데스크톱 · x86-64</span>
+        <h3>Coai 데스크톱</h3>
+        <p class="meta">v0.1.55 · .deb · 약 163MB · Ubuntu 22.04, Debian 12 이상</p>
+        <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/download/v0.1.55/Coai_0.1.55_amd64.deb">.deb 받기</a>
+        <pre class="fold"><span class="c"># 받은 파일이 있는 폴더에서</span>
+sudo apt install ./Coai_0.1.55_amd64.deb</pre>
+        <ol class="steps">
+          <li><b>1</b><span><strong>설치.</strong> 위 한 줄로 깝니다. 앱 목록에 Coai가 생깁니다. 지울 때는 <code>sudo apt remove coai</code>입니다.</span></li>
+          <li><b>2</b><span><strong>엔진 넣기.</strong> 앱을 켜고 설정 화면에서 쓰실 엔진 자격을 넣으면 직원이 일을 시작합니다.</span></li>
+          <li><b>3</b><span><strong>업데이트.</strong> 새 판이 나오면 앱 안에 카드가 뜹니다. 누르면 설치하고, 이때 이 PC의 암호를 묻습니다.</span></li>
+        </ol>
+        <p class="meta" style="margin:14px 0 0">한 사람이 자기 PC에서 쓰는 판입니다. 데이터는 <code>~/.local/share/dev.coai.desktop</code>에 쌓이고 앱을 지워도 남습니다.
+          터미널의 <code>coai</code> 명령은 아직 이 앱에 붙지 않습니다.</p>
+        <p class="hash">SHA-256<br>19fca4eb3ad4c7ce9e7e20226f24df1512f4dfb6b6ba92900ccebcf53b30cd8d</p>
       </article>
 
       <article class="card">
         <span class="tag">Linux 셀프호스트 · x86-64</span>
         <h3>Coai 서버</h3>
-        <p class="meta">v0.1.54 · tar.gz · 약 152MB · Node 동봉(glibc x86-64)</p>
-        <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/download/v0.1.54/coai-server-0.1.54-linux-x64.tar.gz">타르볼 받기</a>
+        <p class="meta">v0.1.55 · tar.gz · 약 152MB · Node 동봉(glibc x86-64)</p>
+        <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/download/v0.1.55/coai-server-0.1.55-linux-x64.tar.gz">타르볼 받기</a>
         <pre class="fold"><span class="c"># 한 줄 설치 — 다시 실행하면 업데이트입니다</span>
 curl -fsSL https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/latest/download/install.sh | bash</pre>
         <ol class="steps">
           <li><b>1</b><span><strong>설치.</strong> 최신 타르볼을 받아 systemd 사용자 서비스로 띄웁니다. root 권한은 필요 없고, 업데이트해도 데이터 폴더는 그대로입니다.</span></li>
           <li><b>2</b><span><strong>접속.</strong> 서버는 이 기계의 <code>127.0.0.1:53011</code>에만 열립니다. 다른 컴퓨터에서는 SSH 터널로 붙습니다.</span></li>
           <li><b>3</b><span><strong>직접 띄우려면.</strong> 받은 타르볼 안 <code>README.md</code>대로 <code>PORT</code>, <code>HOSTNAME</code>, <code>APP_ROOT</code> 세 값을 꼭 주세요. 빠뜨리면 서버가 3000번 포트로 모든 네트워크에 열리고, 데이터는 업데이트할 때 지워지는 자리에 쌓입니다.</span></li>
+          <li><b>4</b><span><strong>업데이트.</strong> v0.1.55부터는 화면의 <strong>설정 › 공통 설정 › 서버 업데이트</strong>에서 새 판으로 올립니다(로그인을 켠 서버에서는 관리자에게만 보입니다). 그보다 옛 판은 위 한 줄을 한 번 더 돌려 주세요.</span></li>
         </ol>
         <p class="meta" style="margin:14px 0 0">x86-64 기계와 systemd 사용자 세션이 필요합니다. 동봉된 Node는 <strong>glibc</strong>용이라
           Alpine 같은 musl 배포판에서는 시스템 Node 20+로 직접 띄워야 합니다.</p>
-        <p class="hash">SHA-256<br>6f662e58fe7033264526ec058ff256bd6c86635753a500f7673e21e77c464f23</p>
+        <p class="hash">SHA-256<br>eadb9ddf6444155592890db3bfdad4d7d00f25fcd07a7f4218ec94b2e5ec24b7</p>
       </article>
 
       <article class="card">
         <span class="tag">Android 7.0 이상</span>
         <h3>Coai 휴대폰 앱</h3>
-        <p class="meta">v0.1.54 · APK · 약 59MB</p>
+        <p class="meta">v0.1.55 · APK · 약 60MB</p>
         <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/latest/download/coai-android.apk">APK 받기</a>
         <ol class="steps">
           <li><b>1</b><span><strong>받기.</strong> 휴대폰에서 이 단추를 누르거나, PC 앱의 <strong>설정 › 연동 설정 › 휴대폰 연결 › 앱 받기</strong> QR을 휴대폰 카메라로 찍습니다.</span></li>
@@ -264,7 +282,7 @@ curl -fsSL https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/latest/downlo
           <li><b>3</b><span><strong>연결.</strong> 앱에서 <strong>내 PC 연결</strong>로 PC 앱과 묶거나, 사내 Coai 서버 주소(https)를 넣고 로그인합니다.</span></li>
         </ol>
         <p class="meta" style="margin:14px 0 0">Play 스토어 밖에서 받는 앱입니다. 아이폰 앱은 아직 없습니다. 서버 주소는 <strong>https</strong>여야 붙습니다. 안드로이드가 평문 http를 막기 때문입니다.</p>
-        <p class="hash">SHA-256<br>2e951405b65c202be4d08f34a4b6f08b5522c803aa9784d96ad9f9bc3a44dc3e</p>
+        <p class="hash">SHA-256<br>acaaa6586ae8f657596e28093ad8a502d3749c6ceb1502ea9373e6b954324d6e</p>
       </article>
 
     </div>
@@ -274,7 +292,7 @@ curl -fsSL https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/latest/downlo
 <section id="new">
   <div class="wrap why">
     <div>
-      <p class="eyebrow">v0.1.5 ~ v0.1.54 · 새로 더해진 것</p>
+      <p class="eyebrow">v0.1.5 ~ v0.1.55 · 새로 더해진 것</p>
       <h2>회사 현황은 첫 화면에,<br>스킬은 이름으로 부릅니다</h2>
       <p class="sub">
         대화 화면과 터미널(<code>coai</code>)이 같은 규칙으로 움직입니다.
@@ -289,6 +307,18 @@ curl -fsSL https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/latest/downlo
 /tmp 정리해 줘</pre>
     </div>
     <div class="points">
+      <div class="pt">
+        <h3>일 하나를 정해 둔 방식대로 하는 에이전트를 만듭니다</h3>
+        <p>새 메뉴 '에이전트'에서 읽을 자료, 결과를 쓸 폴더, 돌릴 명령을 정해 두면 서버가 실행할 때마다 그 범위를 지킵니다. 직원은 그때그때 판단하며 일하고, 에이전트는 정해 둔 방식을 그대로 되풀이합니다. 권한이 바뀌는 저장은 허락 창에서 한 번 더 확인하고, '시험해 보기'로 먼저 돌려 볼 수 있습니다. 실행이 끝나면 쉬운 요약과 단계별 기록이 남고, 명령 결재는 휴대폰 앱에서도 받습니다(v0.1.55).</p>
+      </div>
+      <div class="pt">
+        <h3>리눅스에서도 데스크톱 앱으로 씁니다</h3>
+        <p>Ubuntu 22.04, Debian 12 이상(64비트 인텔/AMD)에서 받은 .deb 파일을 sudo apt install로 깔면, Windows 설치본처럼 앱을 켤 때 그 PC 안에서 서버가 뜨고 창에 화면이 나옵니다. 여러 사람에게 서비스하는 서버판과는 다른 판입니다. 터미널의 coai 명령은 아직 이 앱에 붙지 않습니다(v0.1.55).</p>
+      </div>
+      <div class="pt">
+        <h3>리눅스 앱과 서버판도 앱 안에서 업데이트합니다</h3>
+        <p>새 판이 나오면 리눅스 앱은 설정의 '앱 업데이트'에서, 서버판은 설정의 '서버 업데이트'에서 눌러 올립니다(로그인을 켠 서버에서는 관리자에게만 보입니다). 받은 파일의 서명을 확인한 뒤에만 깔고, 리눅스 앱은 설치할 때 이 PC의 암호를 묻습니다. 지금 깔려 있는 v0.1.54 이하의 서버판은 install.sh를 한 번 다시 돌려 이 판으로 올려 주세요(v0.1.55).</p>
+      </div>
       <div class="pt">
         <h3>회의에서 직원들이 서로의 답을 보지 않고 따로 답한 뒤 정리합니다</h3>
         <p>회의 입력 칸 위의 '따로 답하기'를 켜면 지목한 직원들이 서로의 답을 보지 않고 동시에 답하고(한 번에 세 명까지), 정리할 직원이 합의 · 충돌 · 빈틈 · 권고 · 첫 행동의 다섯 칸으로 정리합니다. 순서대로 말하는 기본 회의에서는 뒤 직원이 첫 발언을 따라가기 쉬워서 더했습니다. 기본 회의는 그대로 쓸 수 있습니다(v0.1.54).</p>
@@ -758,7 +788,7 @@ coai --help</pre>
         <dd>Authenticode 코드 서명을 하지 않았습니다. 그래서 Windows가 만든 사람을 확인해 주지
           않고 SmartScreen이 막습니다. <strong>이 저장소의 릴리스에서 받은 파일만</strong> 쓰시고,
           위의 SHA-256과 대조해 주세요. PowerShell에서는
-          <code>Get-FileHash .\Coai_0.1.54_x64-setup.exe -Algorithm SHA256</code>로 확인할 수 있습니다.</dd>
+          <code>Get-FileHash .\Coai_0.1.55_x64-setup.exe -Algorithm SHA256</code>로 확인할 수 있습니다.</dd>
       </div>
       <div class="note">
         <dt>엔진은 따로입니다</dt>
@@ -767,7 +797,7 @@ coai --help</pre>
       <div class="note">
         <dt>업데이트는 묻고 설치합니다</dt>
         <dd>v0.1.1부터 앱이 새 버전을 확인해 <strong>알려 주고, 누르시면</strong> 설치합니다.
-          몰래 받아 깔지 않습니다. <strong>v0.1.0을 쓰고 계시면 이번 한 번은 위에서 받아
+          몰래 받아 깔지 않습니다. v0.1.55부터는 리눅스 앱과 서버판도 같고, 리눅스 앱은 설치할 때 이 PC의 암호를 묻습니다. <strong>v0.1.0을 쓰고 계시면 이번 한 번은 위에서 받아
           직접 설치</strong>해 주세요. v0.1.0에는 업데이트 기능이 아예 없습니다.</dd>
       </div>
       <div class="note">
@@ -784,7 +814,7 @@ coai --help</pre>
       </div>
       <div class="note">
         <dt>아직 초기 버전입니다</dt>
-        <dd>v0.1.54입니다. 쓰시다 막히는 곳은 저장소 이슈로 알려 주시면 고치겠습니다.</dd>
+        <dd>v0.1.55입니다. 쓰시다 막히는 곳은 저장소 이슈로 알려 주시면 고치겠습니다.</dd>
       </div>
     </dl>
   </div>
