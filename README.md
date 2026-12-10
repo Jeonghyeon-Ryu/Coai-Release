@@ -31,6 +31,8 @@
 
 대화 화면과 터미널(`coai`)이 같은 규칙으로 움직입니다.
 
+- **휴대폰에서 그림을 확대해 볼 수 있습니다** (v0.1.61) — 휴대폰 앱에서 그림 파일을 열고 두 손가락으로 벌리면 커집니다. 두 번 누르면 그 자리가 확대되고, 키운 채로 끌어 옮길 수 있습니다. 긴 화면 갈무리와 사진도 흐려지지 않고 또렷하게 보입니다.
+- **휴대폰 대화의 말풍선 아래가 비지 않습니다** (v0.1.61) — 목록이 들어 있는 긴 답이나 쪽지의 말풍선 아래에 빈 자리가 크게 남던 문제를 고쳤습니다.
 - **Opus 5.5와 Fable 5.2를 고를 수 있습니다** (v0.1.60) — Claude 직원의 모델을 Opus 5.5나 Fable 5.2로 고르면 'does not support this model' 오류가 나며 답하지 못하던 문제를 고쳤습니다. 앱에 든 Claude 엔진이 오래된 판이라 새 모델을 부르지 못했습니다. 모델은 직원 편집 창의 모델 칸이나 대화 창의 /model로 고릅니다.
 - **Claude 직원도 Coai가 만든 도구로 일합니다** (v0.1.59) — Claude와 호환 엔진 직원이 파일을 읽고 쓰고 찾거나 셸 명령을 실행할 때, 엔진에 든 도구 대신 Coai가 만든 도구를 씁니다. 에이전트의 AI 단계도 같습니다. 회사 폴더를 지키는 규칙과 결재, 등록한 MCP 서버는 그대로입니다. 문제가 생기면 '설정 › 공통 설정 › 직원의 손'(계정을 쓰는 서버는 '관리 › 시스템 관리')에서 '엔진 내장'을 고르면 예전처럼 돌아갑니다. 이 되돌리기는 곧 없어집니다.
 - **Codex와 Antigravity 직원도 회사 규칙 안에서 일합니다** (v0.1.59) — Codex와 Antigravity 직원이 자기 도구를 끄고 Coai가 만든 도구로 파일과 셸을 다룹니다. 그래서 다른 직원처럼 회사의 비밀 파일은 열지 못하고 셸 명령은 결재를 받으며, 작업 폴더 일도 맡길 수 있습니다. 하는 일이 진행 카드에 단계마다 보이고, 그림과 PDF를 보며, 회사에 등록한 MCP 서버도 씁니다. 오래 걸리는 명령은 뒤에서 돌리고 결과를 받아 옵니다. Codex 0.166.0과 Antigravity 1.5.24에서 확인했고, 엔진이 다른 판으로 올라가면 그 직원은 멈추고 까닭을 알립니다.
@@ -182,7 +184,7 @@
 SHA-256과 대조하시면 됩니다:
 
 ```powershell
-Get-FileHash .\Coai_0.1.60_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Coai_0.1.61_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Linux — 데스크톱 앱
@@ -191,7 +193,7 @@ Get-FileHash .\Coai_0.1.60_x64-setup.exe -Algorithm SHA256
 여러 사람에게 서비스하는 서버라면 아래의 셀프호스트를 쓰세요.
 
 ```bash
-sudo apt install ./Coai_0.1.60_amd64.deb
+sudo apt install ./Coai_0.1.61_amd64.deb
 ```
 
 필요한 것: Ubuntu 22.04 · Debian 12 이상, 64비트 인텔/AMD. 지울 때는 `sudo apt remove coai`입니다.
@@ -226,7 +228,7 @@ ssh -L 53011:127.0.0.1:53011 사용자@서버
 타르볼을 풀고 안의 `README.md`대로 **세 값을 반드시 주고** 띄웁니다:
 
 ```bash
-tar -xzf coai-server-0.1.60-linux-x64.tar.gz
+tar -xzf coai-server-0.1.61-linux-x64.tar.gz
 cd coai-server
 PORT=53011 HOSTNAME=127.0.0.1 APP_ROOT=$HOME/.coai-selfhost/data/workspaces ./node server.js
 ```
