@@ -225,24 +225,24 @@ footer .grow{margin-left:auto}
       <article class="card">
         <span class="tag">Windows 10/11 · x64</span>
         <h3>Coai 데스크톱</h3>
-        <p class="meta">v0.1.62 · 설치본(.exe) · 약 158MB</p>
-        <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/download/v0.1.62/Coai_0.1.62_x64-setup.exe">설치본 받기</a>
+        <p class="meta">v0.1.63 · 설치본(.exe) · 약 158MB</p>
+        <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/download/v0.1.63/Coai_0.1.63_x64-setup.exe">설치본 받기</a>
         <ol class="steps">
           <li><b>1</b><span><strong>실행.</strong> 내려받은 설치본을 두 번 누릅니다.</span></li>
           <li><b>2</b><span><strong>경고 넘기기.</strong> SmartScreen이 막으면 <strong>추가 정보</strong>, <strong>실행</strong>을 차례로 누릅니다. 아래 안내도 함께 읽어 주세요.</span></li>
           <li><b>3</b><span><strong>엔진 넣기.</strong> 설정 화면에서 쓰실 엔진 자격을 넣으면 직원이 일을 시작합니다.</span></li>
           <li><b>4</b><span><strong>터미널에서도.</strong> 새로 연 터미널의 프로젝트 폴더에서 <code>coai</code>를 치면 그 폴더의 일을 직원에게 맡깁니다. <a href="#cli">아래</a>를 보세요.</span></li>
         </ol>
-        <p class="hash">SHA-256<br>4eccb083288622ebf48505cfaee66b1785370b709a3af6c437ae1a962dfd48ea</p>
+        <p class="hash">SHA-256<br>d4ab678fb9f14b7017a3e8fb05f2527dd887995f32c4fae13a0e1d6a3bc8dc16</p>
       </article>
 
       <article class="card">
         <span class="tag">Linux 데스크톱 · x86-64</span>
         <h3>Coai 데스크톱</h3>
-        <p class="meta">v0.1.62 · .deb · 약 261MB · Ubuntu 22.04, Debian 12 이상</p>
-        <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/download/v0.1.62/Coai_0.1.62_amd64.deb">.deb 받기</a>
+        <p class="meta">v0.1.63 · .deb · 약 261MB · Ubuntu 22.04, Debian 12 이상</p>
+        <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/download/v0.1.63/Coai_0.1.63_amd64.deb">.deb 받기</a>
         <pre class="fold"><span class="c"># 받은 파일이 있는 폴더에서</span>
-sudo apt install ./Coai_0.1.62_amd64.deb</pre>
+sudo apt install ./Coai_0.1.63_amd64.deb</pre>
         <ol class="steps">
           <li><b>1</b><span><strong>설치.</strong> 위 한 줄로 깝니다. 앱 목록에 Coai가 생깁니다. 지울 때는 <code>sudo apt remove coai</code>입니다.</span></li>
           <li><b>2</b><span><strong>엔진 넣기.</strong> 앱을 켜고 설정 화면에서 쓰실 엔진 자격을 넣으면 직원이 일을 시작합니다.</span></li>
@@ -250,14 +250,14 @@ sudo apt install ./Coai_0.1.62_amd64.deb</pre>
         </ol>
         <p class="meta" style="margin:14px 0 0">한 사람이 자기 PC에서 쓰는 판입니다. 데이터는 <code>~/.local/share/dev.coai.desktop</code>에 쌓이고 앱을 지워도 남습니다.
           터미널의 <code>coai</code> 명령은 아직 이 앱에 붙지 않습니다.</p>
-        <p class="hash">SHA-256<br>a0e328088e715c0a0b202842559291dbcf5c185b3e2caca8e2d8d4771e14c901</p>
+        <p class="hash">SHA-256<br>cefcf73302c847d916b8f5cd968ad0c2754a42913eaffad204fe9d2a2fbe6e0e</p>
       </article>
 
       <article class="card">
         <span class="tag">Linux 셀프호스트 · x86-64</span>
         <h3>Coai 서버</h3>
-        <p class="meta">v0.1.62 · tar.gz · 약 248MB · Node 동봉(glibc x86-64)</p>
-        <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/download/v0.1.62/coai-server-0.1.62-linux-x64.tar.gz">타르볼 받기</a>
+        <p class="meta">v0.1.63 · tar.gz · 약 248MB · Node 동봉(glibc x86-64)</p>
+        <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/download/v0.1.63/coai-server-0.1.63-linux-x64.tar.gz">타르볼 받기</a>
         <pre class="fold"><span class="c"># 한 줄 설치 — 다시 실행하면 업데이트입니다</span>
 curl -fsSL https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/latest/download/install.sh | bash</pre>
         <ol class="steps">
@@ -268,13 +268,13 @@ curl -fsSL https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/latest/downlo
         </ol>
         <p class="meta" style="margin:14px 0 0">x86-64 기계와 systemd 사용자 세션이 필요합니다. 동봉된 Node는 <strong>glibc</strong>용이라
           Alpine 같은 musl 배포판에서는 시스템 Node 20+로 직접 띄워야 합니다.</p>
-        <p class="hash">SHA-256<br>7501c5878f0d6e3e8fe9dc5496ec44973a0fe903b462739c69c25b48e6ed6686</p>
+        <p class="hash">SHA-256<br>4414aed65166247156c01b60f34f537e23cc629a83ef7da5fbc9f8f33e915001</p>
       </article>
 
       <article class="card">
         <span class="tag">Android 7.0 이상</span>
         <h3>Coai 휴대폰 앱</h3>
-        <p class="meta">v0.1.62 · APK · 약 60MB</p>
+        <p class="meta">v0.1.63 · APK · 약 60MB</p>
         <a class="btn primary" href="https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/latest/download/coai-android.apk">APK 받기</a>
         <ol class="steps">
           <li><b>1</b><span><strong>받기.</strong> 휴대폰에서 이 단추를 누르거나, PC 앱의 <strong>설정 › 연동 설정 › 휴대폰 연결 › 앱 받기</strong> QR을 휴대폰 카메라로 찍습니다.</span></li>
@@ -282,7 +282,7 @@ curl -fsSL https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/latest/downlo
           <li><b>3</b><span><strong>연결.</strong> 앱에서 <strong>내 PC 연결</strong>로 PC 앱과 묶거나, 사내 Coai 서버 주소(https)를 넣고 로그인합니다.</span></li>
         </ol>
         <p class="meta" style="margin:14px 0 0">Play 스토어 밖에서 받는 앱입니다. 아이폰 앱은 아직 없습니다. 서버 주소는 <strong>https</strong>여야 붙습니다. 안드로이드가 평문 http를 막기 때문입니다.</p>
-        <p class="hash">SHA-256<br>c2c9cae0460daa52ccdb634cca6d506c57e3c68cac9a71fa844d53b980f01e7e</p>
+        <p class="hash">SHA-256<br>9491677e692fc09b5c458944a164ba1131e6b7170d7160dca72ea653dfb1bc21</p>
       </article>
 
     </div>
@@ -292,7 +292,7 @@ curl -fsSL https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/latest/downlo
 <section id="new">
   <div class="wrap why">
     <div>
-      <p class="eyebrow">v0.1.5 ~ v0.1.62 · 새로 더해진 것</p>
+      <p class="eyebrow">v0.1.5 ~ v0.1.63 · 새로 더해진 것</p>
       <h2>회사 현황은 첫 화면에,<br>스킬은 이름으로 부릅니다</h2>
       <p class="sub">
         대화 화면과 터미널(<code>coai</code>)이 같은 규칙으로 움직입니다.
@@ -308,8 +308,28 @@ curl -fsSL https://github.com/Jeonghyeon-Ryu/Coai-Release/releases/latest/downlo
     </div>
     <div class="points">
       <div class="pt">
+        <h3>서버가 멈춰도 앱이 다시 띄웁니다</h3>
+        <p>데스크톱 앱(Windows · 리눅스)에서 직원이 한꺼번에 일하다 서버가 멈추면, 앱이 서버를 다시 띄우고 보던 화면으로 돌아갑니다. 멈춘 서버가 남긴 작업 프로그램도 정리합니다. 직원이 연 엑셀이나 브라우저처럼 창이 있는 프로그램은 그대로 둡니다. 서버가 남긴 기록은 앱 데이터 폴더의 logs 폴더(server.log)에서 볼 수 있습니다(v0.1.63).</p>
+      </div>
+      <div class="pt">
+        <h3>계획을 먼저 받고 승인한 뒤에 일을 맡깁니다</h3>
+        <p>대화에서 '/plan'을 보내면 직원이 파일을 바꾸지 않고 읽기만 하면서 계획을 세웁니다. 계획은 결재함에 올라오고, 승인하면 직원이 곧바로 그 계획대로 일을 시작합니다. 고칠 점을 적어 계획을 다시 받거나 거절할 수도 있습니다. 계획을 세우는 동안 같은 회사의 다른 일은 잠시 기다립니다. 웹 화면, 휴대폰 앱, coai, 텔레그램에서 모두 됩니다(v0.1.63).</p>
+      </div>
+      <div class="pt">
+        <h3>Gemini 직원도 Coai가 만든 도구로 일합니다</h3>
+        <p>Gemini 직원이 파일을 읽고 쓰고 명령을 실행할 때 다른 직원과 같은 Coai 도구를 씁니다. 그래서 회사 폴더 밖과 비밀 파일은 다른 직원과 똑같이 막히고, 명령은 결재를 거칩니다. 하루 사용 한도에 걸리면 몇 분씩 다시 시도하며 매달리지 않고 곧바로 한국어로 알려 줍니다. Coai가 확인한 Gemini 판(0.57.0, 0.73.0)에서만 일하고, 다른 판이 깔려 있으면 확인한 판을 까는 명령을 알려 줍니다(v0.1.63).</p>
+      </div>
+      <div class="pt">
+        <h3>'/'를 치면 명령도 함께 나옵니다</h3>
+        <p>대화 입력창에 '/'를 치면 스킬과 함께 /plan, /goal, /model, /effort 명령이 한 목록에 나옵니다. 입력창 위에 있던 [끝날 때까지] 단추는 없앴고, 목표는 '/goal 조건'으로 겁니다(v0.1.63).</p>
+      </div>
+      <div class="pt">
+        <h3>대화 위의 '성적표'가 '인사기록카드'가 됐습니다</h3>
+        <p>넓은 화면에서는 인사기록카드라고 쓰고, 창이 좁을 때는 신분증 모양 아이콘으로 바뀝니다(v0.1.63).</p>
+      </div>
+      <div class="pt">
         <h3>목표를 걸어 두면 이뤄질 때까지 이어서 일합니다</h3>
-        <p>대화에서 [끝날 때까지]를 켜고 지시를 보내거나 '/goal 조건'을 보내면, 직원의 일이 끝날 때마다 판정 AI가 조건을 확인하고 아직이면 같은 직원에게 이어서 시킵니다. 대화 위 띠에서 진행을 보고 멈추거나 이어서 할 수 있습니다. 회차와 턴 수의 상한은 설정에서 정합니다(v0.1.62).</p>
+        <p>대화에서 '/goal 조건'을 보내면, 직원의 일이 끝날 때마다 판정 AI가 조건을 확인하고 아직이면 같은 직원에게 이어서 시킵니다. 대화 위 띠에서 진행을 보고 멈추거나 이어서 할 수 있습니다. 회차와 턴 수의 상한은 설정에서 정합니다(v0.1.62).</p>
       </div>
       <div class="pt">
         <h3>폴더가 깊은 스킬도 들어옵니다</h3>
@@ -855,8 +875,8 @@ coai --help</pre>
         <p>설치 스크립트가 <code>~/.local/bin/coai</code>를 만듭니다. 다른 컴퓨터의 폴더는 서버가 볼 수 없어서, 원격에서 보낸 폴더는 거절합니다. 그때는 <code>--no-folder</code>로 회사 폴더에서 일하게 할 수 있습니다.</p>
       </div>
       <div class="pt">
-        <h3>열지 않는 폴더와 엔진</h3>
-        <p>홈 폴더 자체와 인증 정보가 든 폴더(<code>~/.ssh</code> 등)는 열지 않습니다. 폴더 밖을 막을 수 없는 엔진(셸을 연 Gemini)에게는 폴더 일을 맡기지 않습니다.</p>
+        <h3>열지 않는 폴더</h3>
+        <p>홈 폴더 자체와 인증 정보가 든 폴더(<code>~/.ssh</code> 등)는 열지 않습니다.</p>
       </div>
     </div>
   </div>
@@ -872,7 +892,7 @@ coai --help</pre>
         <dd>Authenticode 코드 서명을 하지 않았습니다. 그래서 Windows가 만든 사람을 확인해 주지
           않고 SmartScreen이 막습니다. <strong>이 저장소의 릴리스에서 받은 파일만</strong> 쓰시고,
           위의 SHA-256과 대조해 주세요. PowerShell에서는
-          <code>Get-FileHash .\Coai_0.1.62_x64-setup.exe -Algorithm SHA256</code>로 확인할 수 있습니다.</dd>
+          <code>Get-FileHash .\Coai_0.1.63_x64-setup.exe -Algorithm SHA256</code>로 확인할 수 있습니다.</dd>
       </div>
       <div class="note">
         <dt>엔진은 따로입니다</dt>
@@ -898,7 +918,7 @@ coai --help</pre>
       </div>
       <div class="note">
         <dt>아직 초기 버전입니다</dt>
-        <dd>v0.1.62입니다. 쓰시다 막히는 곳은 저장소 이슈로 알려 주시면 고치겠습니다.</dd>
+        <dd>v0.1.63입니다. 쓰시다 막히는 곳은 저장소 이슈로 알려 주시면 고치겠습니다.</dd>
       </div>
     </dl>
   </div>
