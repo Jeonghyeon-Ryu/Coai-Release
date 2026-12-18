@@ -31,6 +31,7 @@
 
 대화 화면과 터미널(`coai`)이 같은 규칙으로 움직입니다.
 
+- **Codex와 Gemini도 새 판으로 올라도 그대로 일합니다** (v0.1.66) — Codex나 Gemini가 새 판이 되면 Coai가 그 컴퓨터에서 몇 초 동안 확인한 뒤 계속 씁니다. 확인에는 모델 사용량이 들지 않습니다. 앞 대화를 이어 쓰지 못하는 판에서는 매번 새 대화로 일하면서 최근 대화를 함께 넘깁니다.
 - **Antigravity가 새 판으로 올라도 그대로 일합니다** (v0.1.65) — Antigravity가 저절로 새 판이 되면 Coai가 그 컴퓨터에서 한 번 짧게 확인한 뒤 계속 씁니다. 확인은 처음 한 번 30초쯤 걸리고, Antigravity 직원이 Coai가 허락한 도구로만 일하는지 봅니다. 확인을 통과하지 못한 판에서는 그 직원이 쉬고 까닭을 알려 줍니다.
 - **직원마다 승인한 계획을 모아 봅니다** (v0.1.64) — 대화 위 인사기록카드 왼쪽의 계획 아이콘을 누르면 그 직원의 계획이 나옵니다. 결재를 기다리는 계획과 지금까지 승인한 계획을 볼 수 있고, 결재를 기다리는 계획이 있으면 아이콘에 점이 붙습니다. 같은 이름으로 직원을 다시 뽑아도 옛 직원의 계획이나 줄에 서 있던 지시는 따라오지 않습니다.
 - **서버가 멈춰도 앱이 다시 띄웁니다** (v0.1.63) — 데스크톱 앱(Windows · 리눅스)에서 직원이 한꺼번에 일하다 서버가 멈추면, 앱이 서버를 다시 띄우고 보던 화면으로 돌아갑니다. 멈춘 서버가 남긴 작업 프로그램도 정리합니다. 직원이 연 엑셀이나 브라우저처럼 창이 있는 프로그램은 그대로 둡니다. 서버가 남긴 기록은 앱 데이터 폴더의 logs 폴더(server.log)에서 볼 수 있습니다.
@@ -195,7 +196,7 @@
 SHA-256과 대조하시면 됩니다:
 
 ```powershell
-Get-FileHash .\Coai_0.1.65_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Coai_0.1.66_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Linux — 데스크톱 앱
@@ -204,7 +205,7 @@ Get-FileHash .\Coai_0.1.65_x64-setup.exe -Algorithm SHA256
 여러 사람에게 서비스하는 서버라면 아래의 셀프호스트를 쓰세요.
 
 ```bash
-sudo apt install ./Coai_0.1.65_amd64.deb
+sudo apt install ./Coai_0.1.66_amd64.deb
 ```
 
 필요한 것: Ubuntu 22.04 · Debian 12 이상, 64비트 인텔/AMD. 지울 때는 `sudo apt remove coai`입니다.
@@ -239,7 +240,7 @@ ssh -L 53011:127.0.0.1:53011 사용자@서버
 타르볼을 풀고 안의 `README.md`대로 **세 값을 반드시 주고** 띄웁니다:
 
 ```bash
-tar -xzf coai-server-0.1.65-linux-x64.tar.gz
+tar -xzf coai-server-0.1.66-linux-x64.tar.gz
 cd coai-server
 PORT=53011 HOSTNAME=127.0.0.1 APP_ROOT=$HOME/.coai-selfhost/data/workspaces ./node server.js
 ```
