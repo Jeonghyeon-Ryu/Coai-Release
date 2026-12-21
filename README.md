@@ -31,6 +31,7 @@
 
 대화 화면과 터미널(`coai`)이 같은 규칙으로 움직입니다.
 
+- **/r-mode의 이름이 /rscc-mode로 바뀌었습니다** (v0.1.69) — 직원이 직접 재현하고 확인하며 일하게 하는 명령을 이제 '/rscc-mode'로 켜고 '/rscc-mode off'로 끕니다. 쓰던 대로 '/r-mode'를 보내도 똑같이 켜지고 꺼지며, 이미 켜 둔 직원은 그대로 켜져 있습니다. 휴대폰 앱에서 새 이름을 쓰려면 PC나 서버의 Coai를 먼저 이 판으로 올려 주세요.
 - **밖에서 가져온 스킬의 이름과 설명이 따옴표 없이 보입니다** (v0.1.68) — 스킬 파일의 머리말에 이름이나 설명을 따옴표로 감싸 둔 경우, 예전에는 스킬 목록과 '/' 목록에 따옴표까지 함께 보였습니다. 이제 따옴표를 벗겨 적힌 내용만 보여 주고, 직원도 그 설명을 보고 쓸 스킬을 고릅니다.
 - **직원이 직접 재현하고 확인하며 일하게 합니다(/r-mode)** (v0.1.67) — 대화에서 '/r-mode'를 보내면 그 직원은 일을 받을 때 조사, 버그, 기능, 리팩터링, 성능, 시제품 가운데 어떤 일인지 먼저 밝히고 그 일에 맞는 순서대로 일합니다. 버그는 고치기 전에 먼저 재현하고, 고친 뒤에는 같은 명령을 다시 돌려 그 결과를 보고에 붙입니다. 조사를 맡기면 파일을 고치지 않고 근거가 되는 파일과 줄을 함께 답합니다. 직원마다 따로 켜지고, 입력창 위의 'r-mode ×'를 누르거나 '/r-mode off'를 보내면 꺼집니다. 확인하는 단계가 늘어 답이 조금 늦어지고, 모델에 따라 따르는 정도가 다릅니다.
 - **직원이 부탁한 것만 가장 적은 코드로 만들게 합니다(/ponytail)** (v0.1.67) — 대화에서 '/ponytail'을 보내면 그 직원은 부탁받은 일은 끝까지 하되 새 코드는 가장 적게 씁니다. 세기는 lite, full, ultra 세 가지이고 그냥 보내면 full입니다. 보고 끝에는 하지 않은 것과 위험을 한 줄씩 적습니다. 직원마다 따로 켜지고, 입력창 위의 칩에서 ×를 누르거나 '/ponytail off'를 보내면 꺼집니다. /r-mode와 함께 켤 수 있고, 웹 화면, 휴대폰 앱, coai에서 모두 됩니다.
@@ -199,7 +200,7 @@
 SHA-256과 대조하시면 됩니다:
 
 ```powershell
-Get-FileHash .\Coai_0.1.68_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Coai_0.1.69_x64-setup.exe -Algorithm SHA256
 ```
 
 ## Linux — 데스크톱 앱
@@ -208,7 +209,7 @@ Get-FileHash .\Coai_0.1.68_x64-setup.exe -Algorithm SHA256
 여러 사람에게 서비스하는 서버라면 아래의 셀프호스트를 쓰세요.
 
 ```bash
-sudo apt install ./Coai_0.1.68_amd64.deb
+sudo apt install ./Coai_0.1.69_amd64.deb
 ```
 
 필요한 것: Ubuntu 22.04 · Debian 12 이상, 64비트 인텔/AMD. 지울 때는 `sudo apt remove coai`입니다.
@@ -243,7 +244,7 @@ ssh -L 53011:127.0.0.1:53011 사용자@서버
 타르볼을 풀고 안의 `README.md`대로 **세 값을 반드시 주고** 띄웁니다:
 
 ```bash
-tar -xzf coai-server-0.1.68-linux-x64.tar.gz
+tar -xzf coai-server-0.1.69-linux-x64.tar.gz
 cd coai-server
 PORT=53011 HOSTNAME=127.0.0.1 APP_ROOT=$HOME/.coai-selfhost/data/workspaces ./node server.js
 ```
